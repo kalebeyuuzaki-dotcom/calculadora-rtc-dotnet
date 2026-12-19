@@ -4,13 +4,13 @@
 
 Motor de cálculo tributário desenvolvido em **C# e .NET**, inspirado nas regras de negócio da **Calculadora da Reforma Tributária do Consumo (RTC)** da Receita Federal do Brasil.
 
-## 🎯 Objetivo do Projeto
+## Objetivo do Projeto
 
 O objetivo principal deste repositório é traduzir regras tributárias reais e complexas — envolvendo o **Imposto Seletivo (IS)**, a **Contribuição sobre Bens e Serviços (CBS)** e o **Imposto sobre Bens e Serviços (IBS)** — para o ecossistema .NET moderno.
 
 Nesta fase inicial (MVP), o foco está na precisão matemática (`decimal`), no isolamento das regras de cálculo puro em memória e na validação rigorosa por meio de testes unitários, sem acoplamento com banco de dados.
 
-## 🏗️ Arquitetura da Solução
+## Arquitetura da Solução
 
 A solução foi estruturada para separar completamente a lógica matemática tributária da camada de exposição HTTP:
 
@@ -23,13 +23,13 @@ CalculadoraRtc/
     └── CalculadoraRtc.Tests/    # Testes unitários com xUnit para validação das fórmulas
 ```
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
-- **C# / .NET**
+- **C# / .NET: versão 10**
 - **ASP.NET Core Web API**
 - **xUnit** (Testes Unitários)
 
-## 🗺️ Roadmap do MVP
+## Roadmap do MVP
 
 - [x] Estruturação inicial da solução (`.slnx`), projetos e referências
 - [ ] Cálculo da base de incidência do Imposto Seletivo (IS)
@@ -39,7 +39,7 @@ CalculadoraRtc/
 - [ ] Exposição dos endpoints na Web API
 - [ ] Pipeline de CI com GitHub Actions
 
-## 🚀 Como Executar
+## Como Executar
 
 Clone o repositório e execute os comandos na raiz da solução:
 
