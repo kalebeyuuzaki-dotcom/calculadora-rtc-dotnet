@@ -1,3 +1,5 @@
+using CalculadoraRtc.Core.Services.BaseCalculo;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -5,6 +7,9 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
+
+// Registro de serviços essenciais do projeto CalculadoraRtc.Core
+builder.Services.AddScoped<IBaseCalculoService, BaseCalculoService>();
 
 var app = builder.Build();
 
