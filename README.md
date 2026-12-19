@@ -6,7 +6,7 @@ Motor de cálculo tributário desenvolvido em **C# e .NET**, inspirado nas regra
 
 ## 🎯 Objetivo do Projeto
 
-O objetivo principal deste repositório é traduzir regras tributárias reais e complexas — envolvendo o **Imposto Seletivo (IS)**, a **Contribuição sobre Bens e Serviços (CBS)** e o **Imposto sobre Bens e Serviços (IBS)** — para o ecossistema .NET moderno. 
+O objetivo principal deste repositório é traduzir regras tributárias reais e complexas — envolvendo o **Imposto Seletivo (IS)**, a **Contribuição sobre Bens e Serviços (CBS)** e o **Imposto sobre Bens e Serviços (IBS)** — para o ecossistema .NET moderno.
 
 Nesta fase inicial (MVP), o foco está na precisão matemática (`decimal`), no isolamento das regras de cálculo puro em memória e na validação rigorosa por meio de testes unitários, sem acoplamento com banco de dados.
 
@@ -25,9 +25,9 @@ CalculadoraRtc/
 
 ## 🛠️ Tecnologias Utilizadas
 
-* **C# / .NET**
-* **ASP.NET Core Web API**
-* **xUnit** (Testes Unitários)
+- **C# / .NET**
+- **ASP.NET Core Web API**
+- **xUnit** (Testes Unitários)
 
 ## 🗺️ Roadmap do MVP
 
@@ -44,6 +44,9 @@ CalculadoraRtc/
 Clone o repositório e execute os comandos na raiz da solução:
 
 ```bash
+# Clone o repositório
+git clone https://github.com/kalebeyuuzaki-dotcom/calculadora-rtc-dotnet.git
+
 # Restaurar dependências e compilar a solução
 dotnet build
 
