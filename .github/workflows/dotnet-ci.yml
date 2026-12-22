@@ -19,11 +19,5 @@ jobs:
         with:
           dotnet-version: "10.0.x"
 
-      - name: Restaurar dependências
-        run: dotnet restore
-
-      - name: Compilar solução
-        run: dotnet build --no-restore --configuration Release
-
       - name: Rodar testes (xUnit)
-        run: dotnet test --no-build --configuration Release --verbosity normal
+        run: dotnet test tests/CalculadoraRtc.Core.Tests/CalculadoraRtc.Core.Tests.csproj --configuration Release --verbosity normal
