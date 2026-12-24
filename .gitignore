@@ -3,6 +3,9 @@
 ##
 ## Get latest from `dotnet new gitignore`
 
+# Utils explains and tips
+terminal.txt
+
 # dotenv files
 .env
 
