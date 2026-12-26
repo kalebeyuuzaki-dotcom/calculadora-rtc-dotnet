@@ -14,5 +14,5 @@ public interface IBaseCalculoService
     /// </summary>
     /// <param name="input">Modelo de entrada esperado para o cálculo.</param>
     /// <returns>Retorna o modelo de saída em caso de sucesso.</returns>
-    BaseCalculoISOutput CalcularBaseIS(BaseCalculoISMercadoriasInput input);
+    BaseCalculoISMercadoriasModel CalcularBaseIS(BaseCalculoISMercadoriasInput input);
 }
