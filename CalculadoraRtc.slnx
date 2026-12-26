@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CalculadoraRtc.Api/CalculadoraRtc.Api.csproj" />
+    <Project Path="src/CalculadoraRtc.Core/CalculadoraRtc.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CalculadoraRtc.Core.Tests/CalculadoraRtc.Core.Tests.csproj" />
+  </Folder>
+</Solution>
