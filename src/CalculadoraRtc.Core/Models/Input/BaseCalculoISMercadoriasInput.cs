@@ -1,7 +1,7 @@
 using System.ComponentModel;
 using System.ComponentModel.DataAnnotations;
 
-namespace CalculadoraRtc.Core.Models.Input.BaseCalculo;
+namespace CalculadoraRtc.Core.Models.Input;
 
 /// <summary>
 /// Entrada para cálculo da base do Imposto Seletivo sobre mercadorias.
@@ -48,7 +48,7 @@ public sealed class BaseCalculoISMercadoriasInput
     [Range(typeof(decimal), ValorMinimo, ValorMaximo, ParseLimitsInInvariantCulture = true, ErrorMessage = "O frete cobrado deve ser maior ou igual a zero.")]
     [DefaultValue(typeof(decimal), "0.00")]
     [Display(Name = "Frete cobrado como parte do valor da operação")]
-    public decimal FreteCobrado { get; set; } = 0.00m;
+    public decimal Frete { get; set; } = 0.00m;
 
     [Range(typeof(decimal), ValorMinimo, ValorMaximo, ParseLimitsInInvariantCulture = true, ErrorMessage = "Outros tributos devem ser maiores ou iguais a zero.")]
     [DefaultValue(typeof(decimal), "0.00")]

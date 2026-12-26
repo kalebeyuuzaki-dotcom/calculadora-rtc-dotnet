@@ -1,4 +1,4 @@
-using CalculadoraRtc.Core.Models.Input.BaseCalculo;
+using CalculadoraRtc.Core.Models.Input;
 using CalculadoraRtc.Core.Models.Output;
 
 namespace CalculadoraRtc.Core.Services.BaseCalculo;
