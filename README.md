@@ -32,12 +32,13 @@ CalculadoraRtc/
 ## Roadmap do MVP
 
 - [x] Estruturação inicial da solução (`.slnx`), projetos e referências
-- [ ] Cálculo da base de incidência do Imposto Seletivo (IS)
-- [ ] Cálculo da base de incidência do CBS e IBS (CIBS)
-- [ ] Regras de transição tributária (2026, 2027 e 2033)
+- [x] Pipeline de CI com GitHub Actions
+- [x] Cálculo da base de incidência do Imposto Seletivo (IS)
+- [x] Cálculo da base de incidência do CBS e IBS (CIBS)
+- [x] Regras de transição nas bases de cálculo (marcos de 2026, 2027 e 2033)
+- [ ] Aplicação das alíquotas de IS, CBS e IBS conforme anos de transição
 - [ ] Cálculo reverso (formação de preço a partir do valor líquido)
 - [ ] Exposição dos endpoints na Web API
-- [ ] Pipeline de CI com GitHub Actions
 
 ## Como Executar
 
