@@ -20,7 +20,7 @@ CalculadoraRtc/
 │   ├── CalculadoraRtc.Core/     # Regras de negócio puras, fórmulas de cálculo e modelos
 │   └── CalculadoraRtc.Api/      # Endpoints REST em ASP.NET Core
 └── tests/
-    └── CalculadoraRtc.Tests/    # Testes unitários com xUnit para validação das fórmulas
+    └── CalculadoraRtc.Core.Tests/    # Testes unitários com xUnit para validação das fórmulas
 ```
 
 ## Tecnologias Utilizadas
